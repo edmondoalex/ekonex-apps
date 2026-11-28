@@ -1,6 +1,6 @@
 {
   "name": "e-Face X4",
-  "version": "2.21.401-dist200",
+  "version": "2.21.401-dist201",
   "slug": "e_face_x4",
   "description": "Interfaccia unificata per gli add-on e-Konex",
   "url": "https://github.com/edmondoalex/e-Face-X4",
@@ -34,6 +34,10 @@
     "amd64"
   ],
   "options": {
+    "event_register": {
+      "authority": "legacy",
+      "hub_url": ""
+    },
     "home_name": "Casa",
     "installer_password": "",
     "demo_mode": true,
@@ -82,6 +86,10 @@
     }
   },
   "schema": {
+    "event_register": {
+      "authority": "list(legacy|capture|econtrol)",
+      "hub_url": "str?"
+    },
     "home_name": "str?",
     "installer_password": "password?",
     "demo_mode": "bool?",

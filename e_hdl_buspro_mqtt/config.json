@@ -2,7 +2,7 @@
   "name": "e-Control Hub",
   "slug": "e_hdl_buspro_mqtt",
   "description": "Ekonex multi-bus edge gateway. Active driver: HDL BusPro.",
-  "version": "0.1.720-dist212",
+  "version": "0.1.720-dist213",
   "startup": "services",
   "boot": "manual",
   "homeassistant_api": true,
@@ -18,6 +18,9 @@
     "share:rw"
   ],
   "options": {
+    "event_register_authority": "legacy",
+    "event_register_peer_bind": "",
+    "event_register_key_generation": 1,
     "gateway_host": "192.168.1.10",
     "gateway_port": 6000,
     "gateway_local_ip": "",
@@ -60,6 +63,9 @@
     "component_api_key": ""
   },
   "schema": {
+    "event_register_authority": "list(legacy|econtrol)",
+    "event_register_peer_bind": "str?",
+    "event_register_key_generation": "int?",
     "gateway_host": "str",
     "gateway_port": "port",
     "gateway_local_ip": "str?",
