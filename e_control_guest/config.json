@@ -1,6 +1,6 @@
 {
     "name":  "e-Control Guest",
-    "version":  "0.1.0-rc40",
+    "version":  "0.1.0-rc41",
     "slug":  "e_control_guest",
     "description":  "Condivisione controllata e verificabile di dashboard Guest",
     "url":  "https://github.com/edmondoalex/e-Control_Guest",
@@ -40,7 +40,8 @@
                     "cloudflare_proxy_cidrs":  [
 
                                                ],
-                    "cloudflare_proxy_secret":  ""
+                    "cloudflare_proxy_secret":  "",
+                    "manager_relay_secret":  ""
                 },
     "schema":  {
                    "guest_port":  "port",
@@ -57,7 +58,8 @@
                    "cloudflare_proxy_cidrs":  [
                                                   "str"
                                               ],
-                   "cloudflare_proxy_secret":  "password?"
+                   "cloudflare_proxy_secret":  "password?",
+                   "manager_relay_secret":  "password?"
                },
     "image":  "ghcr.io/edmondoalex/ekonex-econtrol-guest"
 }
